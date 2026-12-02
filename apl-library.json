@@ -1,0 +1,20 @@
+{
+  "name": "flet",
+  "package": "flet",
+  "version": "1.0.0",
+  "title": "مكتبة flet — تطبيقات Flutter من بايثون للغة APL",
+  "description": "تطبيقات Flutter من بايثون. كلمات عربية للغة APL تلف حزمة flet.",
+  "entry": "flet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flet"
+}
